@@ -21,7 +21,7 @@ The repository contains:
 - 628 AI-generated videos, most of them produced by the authors with several text-to-video applications and the rest collected from social media;
 - 727 real videos collected from YouTube, Instagram, X and Facebook.
 
-**Download:** [data set link to be added]
+**Download:** in the update phase. 
 
 Place the videos at the repository root in the following layout (or set the `DISASTER_ROOT` environment variable to the folder that contains `class_dataset/`):
 
